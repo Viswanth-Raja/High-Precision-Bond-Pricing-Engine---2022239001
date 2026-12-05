@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
 **Candidate Name:** Viswanth R 
 **Institution & Roll Identifier:** College of Engineering, Guindy | 2022239001  
-**GitHub Repository Link:** [https://github.com/Viswanthr3/yubi-challenge]  
-**Target Commit Hash:** [Update with `git rev-parse HEAD` before freeze]  
+**GitHub Repository Link:** https://github.com/Viswanth-Raja/High-Precision-Bond-Pricing-Engine---2022239001.git 
+**Target Commit Hash:** ca452aac88f653768d3f18ffa711209b5498e7a7  
 
 ## 1. Problem Definition
 Institutional fixed-income platforms require a deterministic, sub-millisecond bond pricing engine eliminating timezone drift, floating-point accumulation errors, and day-count ambiguities across sovereign, corporate, amortizing, floating-rate, and callable instruments, while coupling valuation to primary issuance price elasticity of demand.
